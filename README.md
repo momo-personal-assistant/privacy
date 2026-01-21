@@ -29,17 +29,17 @@ Every AI product handling personal data makes compromises:
 │    YOUR DEVICE                              OUR SERVERS                      │
 │    ───────────                              ───────────                      │
 │                                                                              │
-│    ┌─────────────────┐                   ┌─────────────────┐                │
-│    │  Recovery       │                   │                 │                │
-│    │  Phrase         │                   │   Encrypted     │                │
-│    │  (24 words)     │                   │   Ciphertext    │                │
-│    │       │         │                   │   ████████████  │                │
-│    │       ▼         │                   │   ████████████  │                │
-│    │  Encryption     │──── ciphertext ──▶│   ████████████  │                │
-│    │  Key            │                   │                 │                │
-│    │  (AES-256)      │                   │   No keys here  │                │
-│    │                 │                   │                 │                │
-│    └─────────────────┘                   └─────────────────┘                │
+│    ┌─────────────────┐                   ┌─────────────────┐                 │
+│    │  Recovery       │                   │                 │                 │
+│    │  Phrase         │                   │   Encrypted     │                 │
+│    │  (24 words)     │                   │   Ciphertext    │                 │
+│    │       │         │                   │   ████████████  │                 │
+│    │       ▼         │                   │   ████████████  │                 │
+│    │  Encryption     │──── ciphertext ──▶│   ████████████  │                 │
+│    │  Key            │                   │                 │                 │
+│    │  (AES-256)      │                   │   No keys here  │                 │
+│    │                 │                   │                 │                 │
+│    └─────────────────┘                   └─────────────────┘                 │
 │                                                                              │
 │    The key stays with you.               We store only ciphertext.           │
 │                                                                              │
